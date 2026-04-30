@@ -1,0 +1,2 @@
+-Spintax should always look like this {{RANDOM|variantA|variantB|variantC}}
+-Every time you create a script i want you to put it on a different folder called "scripts" and each script that you create should be under its own md file
